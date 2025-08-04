@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Main Menu</title>
+ <script>
+   function goToPage() {
+     const options = document.getElementsByName("option");
+     let selected = "";
+ 
+     for (let i = 0; i < options.length; i++) {
+       if (options[i].checked) {
+         selected = options[i].value;
+         break;
+       }
+     }
+ 
+     if (selected) {
+       window.location.href = selected;
+     }
+   }
+ </script>
+</head>
+<body>
+ <h2 style="position:relative;left:100px;font-family:algerian;">MAIN MENU</h2>
+ <form>
+   <input type="radio" name="option" value="help.html" checked> Help instructions<br>
+   <input type="radio" name="option" value="video.html"> Video about Myself<br>
+   <input type="radio" name="option" value="personal.html"> My personal webpage<br>
+   <input type="radio" name="option" value="gamme.html"> Start this game<br><br>
+   <input type="button" value="RUN" onclick="goToPage()">click the RUN button to execute the selected option.
+ </form>
+</body>
+</html>
